@@ -1,0 +1,12 @@
+{
+  "domain": "senseflow",
+  "name": "SenseFlow",
+  "codeowners": ["@Manuvilla233"],
+  "config_flow": true,
+  "documentation": "https://github.com/Manuvilla233/SenseFlowHACS",
+  "integration_type": "hub",
+  "iot_class": "cloud_push",
+  "issue_tracker": "https://github.com/Manuvilla233/SenseFlowHACS/issues",
+  "requirements": ["paho-mqtt>=2.0.0"],
+  "version": "0.2.0"
+}

@@ -1,0 +1,54 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "SenseFlow",
+        "description": "Sign in with your SenseFlow app account.",
+        "data": {
+          "email": "Email",
+          "password": "Password"
+        }
+      },
+      "reauth_confirm": {
+        "title": "SenseFlow",
+        "description": "The password for {email} is no longer valid. Enter the current one.",
+        "data": {
+          "password": "Password"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Invalid email or password.",
+      "cannot_connect": "Could not connect to the SenseFlow server."
+    },
+    "abort": {
+      "already_configured": "This account is already configured.",
+      "reauth_successful": "Password updated.",
+      "unique_id_mismatch": "That password belongs to a different account."
+    }
+  },
+  "entity": {
+    "light": {
+      "light": { "name": "Light" }
+    },
+    "number": {
+      "intensity": { "name": "Intensity" }
+    },
+    "sensor": {
+      "pause": { "name": "Pause between sprays" },
+      "runtime": { "name": "Usage counter" },
+      "signal": { "name": "Wi-Fi signal" }
+    }
+  },
+  "exceptions": {
+    "invalid_auth": {
+      "message": "Invalid email or password."
+    },
+    "cannot_connect": {
+      "message": "Could not connect to the SenseFlow server: {error}"
+    },
+    "not_connected": {
+      "message": "Not connected to the SenseFlow server."
+    }
+  }
+}

@@ -1,0 +1,11 @@
+# Respuestas locales de los scripts de prueba (contienen tokens)
+senseflow_respuestas.json
+
+.venv/
+.venv-ha/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# macOS
+.DS_Store
