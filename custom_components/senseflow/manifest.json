@@ -1,6 +1,7 @@
 {
   "domain": "senseflow",
   "name": "SenseFlow",
+  "categories": ["appliances_cleaning"],
   "codeowners": ["@Manuvilla233"],
   "config_flow": true,
   "documentation": "https://github.com/Manuvilla233/SenseFlowHACS",
